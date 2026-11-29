@@ -26,6 +26,8 @@ export default defineConfig({
   },
   vite: {
     resolve: {
+      // Pas d'alias global "entities" : htmlparser2@10 doit résoudre sa propre copie entities@7
+      // (sous-chemin "entities/decode"). Les alias lib/* ci-dessous restent pour les paquets en v4.
       alias: {
         "entities/lib/decode.js": path.resolve(
           import.meta.dirname,
@@ -35,7 +37,6 @@ export default defineConfig({
           import.meta.dirname,
           "node_modules/entities/lib/encode.js",
         ),
-        entities: path.resolve(import.meta.dirname, "node_modules/entities"),
       },
     },
   },
