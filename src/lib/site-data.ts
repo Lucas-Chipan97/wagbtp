@@ -1,4 +1,4 @@
-import logoAsset from "@/assets/logo_wagbtp.png";
+import logoAsset from "@/assets/logo-wag-btp.png";
 import accueilHeroAsset from "@/assets/accueil-hero-villa.png";
 import airFranceCargoAsset from "@/assets/airfrance-cargo-parking-bornes.jpg";
 import cantineMontmirailApresAsset from "@/assets/facade-cantine-montmirail-renovee.jpg";
