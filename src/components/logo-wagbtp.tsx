@@ -1,4 +1,4 @@
-import logo from "@/assets/logo_wagbtp.png";
+import logo from "@/assets/logo-wag-btp.png";
 
 /** Logo officiel WAG-BTP (image d'origine, sans fond ajouté). */
 export function LogoWagBtp({ onDark = false }: { onDark?: boolean }) {
