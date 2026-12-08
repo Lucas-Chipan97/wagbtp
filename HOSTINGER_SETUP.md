@@ -92,17 +92,18 @@ Dans **Déploiement depuis GitHub → paramètres de compilation** :
 
 | Paramètre | Valeur |
 |---|---|
+| Durée d'exécution (runtime) | Node.js (pas Bun / « Chignon ») |
 | Version Node.js | 22.x |
 | Package manager | npm |
 | Commande de build | `npm run build` |
 | Dossier de sortie | `.output` |
-| Fichier d'entrée | `.output/server/index.mjs` |
+| Fichier d'entrée | `server/index.mjs` |
 
-> **Important** : ne pas mettre `src/server.ts` comme fichier d'entrée. C'est un
-> fichier source utilisé seulement pendant la compilation ; il n'existe pas dans
-> `.output` et le déploiement échoue avec « Entry file not found ».
-> Si Hostinger résout le chemin par rapport au dossier de sortie, utiliser
-> `server/index.mjs`.
+> **Important** : le fichier d'entrée est relatif au dossier de sortie `.output`.
+> - `src/server.ts` est un fichier source : il n'existe pas dans `.output`.
+> - `.output/server/index.mjs` est cherché dans `.output/.output/...`.
+>
+> Dans les deux cas, le déploiement échoue avec « Entry file not found ».
 
 Pour tester en local : `npm ci && npm run build && npm start` (port 3000, ou
 `PORT=3999 npm start`).
