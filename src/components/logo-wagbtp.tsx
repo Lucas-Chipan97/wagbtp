@@ -8,7 +8,7 @@ export function LogoWagBtp({ onDark = false }: { onDark?: boolean }) {
       alt="WAG Construction"
       width={1579}
       height={585}
-      className={onDark ? "h-20 w-auto shrink-0 sm:h-24" : "h-14 w-auto shrink-0 sm:h-16 lg:h-[4.5rem]"}
+      className={onDark ? "h-12 w-auto shrink-0 sm:h-14" : "h-10 w-auto shrink-0 sm:h-11 lg:h-12"}
     />
   );
 }
